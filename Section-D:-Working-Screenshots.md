@@ -1,1 +1,2 @@
-screenshots showing your Java Application working (capture screen dumps into a word document) for the following cases:
+Here are some screenshots showing my Java Application working for the following cases:
+> 
