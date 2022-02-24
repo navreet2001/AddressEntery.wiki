@@ -1,1 +1,1 @@
-Welcome to the AddressEntery wiki!
+Welcome to the AddressBook wiki!
