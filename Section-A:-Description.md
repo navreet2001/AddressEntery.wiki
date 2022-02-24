@@ -1,4 +1,4 @@
 
 Here are the details of description of how the system works including:
-Part A:
+Part A: State of Systems
 Part B:
