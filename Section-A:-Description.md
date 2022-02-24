@@ -1,2 +1,4 @@
 
-give a detailed description of how your system works including:
+Here are the details of description of how the system works including:
+Part A:
+Part B:
