@@ -1,0 +1,1 @@
+immediately folllowing D.2 do a removal of a entry followed by a listing
